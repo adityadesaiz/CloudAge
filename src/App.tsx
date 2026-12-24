@@ -69,6 +69,19 @@ const APPS: HubApp[] = [
     accent: 'text-amber-300 border-amber-400/30 bg-amber-400/10',
   },
   {
+    id: 'reelforge',
+    name: 'ReelForge',
+    url: 'https://reelforge.cloudage.workers.dev',
+    category: 'Media',
+    tagline: 'Idea in. Reel out. Fully open source.',
+    description:
+      'Turn an idea into an editable short video: local script templates, animated canvas scenes, captions, synthesized beats and WebM/MP4 download — 100% in your browser, no API keys, no uploads. MIT licensed.',
+    tags: ['Video generator', 'Open source', 'Canvas', 'MediaRecorder'],
+    status: 'Live',
+    featured: true,
+    accent: 'text-orange-300 border-orange-400/30 bg-orange-400/10',
+  },
+  {
     id: 'audioscribe',
     name: 'AudioScribe',
     url: 'https://audiscribe.cloudage.workers.dev',
@@ -158,7 +171,7 @@ export default function App() {
             Governed AI tools, built and hosted at the edge.
           </h1>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-zinc-300 sm:text-lg">
-            Seven live micro-apps by <strong className="text-white">Aditya Shashikant Desai</strong>, AVP – AI, Data
+            Eight live micro-apps by <strong className="text-white">Aditya Shashikant Desai</strong>, AVP – AI, Data
             &amp; Cloud Architect &amp; CARO at MMFSL. Browser-first where possible, honest about demo mode where not.
           </p>
           <div className="mt-6 flex flex-wrap gap-2 text-xs text-zinc-300">
