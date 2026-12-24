@@ -73,10 +73,10 @@ const APPS: HubApp[] = [
     name: 'ReelForge',
     url: 'https://reelforge.cloudage.workers.dev',
     category: 'Media',
-    tagline: 'Idea in. Reel out. Fully open source.',
+    tagline: 'Idea in. Reel out. Pro presenter mode. Fully open source.',
     description:
-      'Turn an idea into an editable short video: local script templates, animated canvas scenes, captions, synthesized beats and WebM/MP4 download — 100% in your browser, no API keys, no uploads. MIT licensed.',
-    tags: ['Video generator', 'Open source', 'Canvas', 'MediaRecorder'],
+      'Generic mode turns an idea into an editable short video. Pro mode is a presenter-reel studio: script-density checker, Veo clip planner, verbatim dual-font captions, framework graphics, AI badge, end card and verification — 100% in your browser, no API keys. MIT licensed.',
+    tags: ['Pro presenter mode', 'Open source', 'Verbatim captions', 'Framework graphics'],
     status: 'Live',
     featured: true,
     accent: 'text-orange-300 border-orange-400/30 bg-orange-400/10',
